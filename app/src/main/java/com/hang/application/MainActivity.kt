@@ -16,7 +16,7 @@ import com.hang.application.ui.theme.HangApplicationTheme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        // 添加注释
+        // 添加注释2
         enableEdgeToEdge()
         setContent {
             HangApplicationTheme {
